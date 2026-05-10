@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战游戏 - 主页</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            max-width: 800px;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .subtitle {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .game-options {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+        .game-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            width: 300px;
+            transition: transform 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        .game-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .game-card h3 {
+            margin-top: 0;
+            color: #ffeb3b;
+        }
+        .game-card p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .play-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .play-button:hover {
+            background: #45a049;
+            transform: scale(1.05);
+        }
+        .play-button.enhanced {
+            background: #ff5722;
+        }
+        .play-button.enhanced:hover {
+            background: #e64a19;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        .feature {
+            text-align: center;
+            max-width: 200px;
+        }
+        .feature-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .github-link {
+            margin-top: 40px;
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        .github-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+        .controls {
+            margin-top: 30px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 0.9em;
+        }
+        .controls h4 {
+            margin-top: 0;
+            color: #ffeb3b;
+        }
+        .controls ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+        .controls li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 坦克大战</h1>
+        <p class="subtitle">经典街机游戏的HTML5重制版</p>
+
+        <div class="game-options">
+            <div class="game-card">
+                <h3>🚗 基础版</h3>
+                <p>经典坦克大战体验，简单易上手</p>
+                <ul style="text-align: left; margin: 15px 0; padding-left: 20px;">
+                    <li>✓ 基础移动和射击</li>
+                    <li>✓ 简单AI敌人</li>
+                    <li>✓ 得分系统</li>
+                </ul>
+                <a href="tank-game.html" class="play-button">开始游戏</a>
+            </div>
+
+            <div class="game-card">
+                <h3>🚀 增强版 ⭐</h3>
+                <p>进阶游戏体验，功能更丰富</p>
+                <ul style="text-align: left; margin: 15px 0; padding-left: 20px;">
+                    <li>✓ 生命值系统</li>
+                    <li>✓ 多关卡挑战</li>
+                    <li>✓ 智能AI敌人</li>
+                    <li>✓ 精美特效</li>
+                </ul>
+                <a href="tank-game-enhanced.html" class="play-button enhanced">开始挑战</a>
+            </div>
+        </div>
+
+        <div class="controls">
+            <h4>🎮 游戏控制</h4>
+            <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;">
+                <div>
+                    <strong>移动:</strong>
+                    <ul>
+                        <li>W - 向上</li>
+                        <li>A - 向左</li>
+                        <li>S - 向下</li>
+                        <li>D - 向右</li>
+                    </ul>
+                </div>
+                <div>
+                    <strong>操作:</strong>
+                    <ul>
+                        <li>空格 - 射击</li>
+                        <li>R - 重新开始</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <h4>精准射击</h4>
+                <p>流畅的射击体验，实时碰撞检测</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <h4>智能AI</h4>
+                <p>敌人会主动追击和躲避</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🏆</div>
+                <h4>挑战模式</h4>
+                <p>多关卡设计，难度递增</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <h4>精美画面</h4>
+                <p>HTML5 Canvas精美渲染</p>
+            </div>
+        </div>
+
+        <a href="https://github.com/asd-w-j/tank-game" class="github-link">
+            ⭐ 查看GitHub项目
+        </a>
+    </div>
+
+    <script>
+        // 添加一些简单的动画效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.game-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
